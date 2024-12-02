@@ -15,6 +15,7 @@ Only one of each challenge subtype can be active at once to avoid compatibility 
 ## Random Challenges
 
 There are currently two types of random challenges: `Full` and `Loottable`
+
 `Full` challenges randomise everything of their specific type. This means that there is no randomisation pattern (e.g. every grass block drops the same randomised item).
 
 `Loottable` challenges randomise everything of their specific type based on a loottable that gets randomised at plugin startup. This means that the randomisation is pattern based (e.g. every grass block drops the same randomised item)
