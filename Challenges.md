@@ -7,10 +7,10 @@ Only one of each challenge subtype can be active at once to avoid compatibility 
 
 # Currently available challenges
 
-- `Random Blocks Full`
-- `Random Blocks Loottable`
-- `Random Mobs Full`
-- `Random Mobs Loottable`
+- [Random Blocks Full](https://github.com/CiryusMedia/ChallengesNeo/wiki/Challenges#random-blocks-full)
+- [Random Blocks Loottable](https://github.com/CiryusMedia/ChallengesNeo/wiki/Challenges#random-blocks-loottable)
+- [Random Mobs Full](https://github.com/CiryusMedia/ChallengesNeo/wiki/Challenges#random-mobs-full)
+- [Random Mobs Loottable](https://github.com/CiryusMedia/ChallengesNeo/wiki/Challenges#random-mobs-loottable)
 
 ## Random Challenges
 
