@@ -5,7 +5,7 @@ Challenges are what makes this plugin interesting. To choose a challenge, use `/
 **Keep in mind:**
 _Only one of each challenge subtype can be active at once to avoid compatibility issues and code that gets double-executed_
 
-#Currently available challenges
+# Currently available challenges
 
 - `Random Blocks Full`
 - `Random Blocks Loottable`
