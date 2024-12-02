@@ -1,0 +1,1 @@
+This is the documentation for using the plugin as a player or server admin
