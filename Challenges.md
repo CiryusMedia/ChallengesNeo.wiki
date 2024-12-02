@@ -1,5 +1,3 @@
-# Challenges
-
 Challenges are what makes this plugin interesting. To choose a challenge, use `/challenge` to open the challenge ui.
 
 **Keep in mind:**
