@@ -3,7 +3,7 @@
 Challenges are what makes this plugin interesting. To choose a challenge, use `/challenge` to open the challenge ui.
 
 **Keep in mind:**
-_Only one of each challenge subtype can be active at once to avoid compatibility issues and code that gets double-executed_
+Only one of each challenge subtype can be active at once to avoid compatibility issues and code that gets double-executed
 
 # Currently available challenges
 
@@ -23,46 +23,46 @@ There are currently two types of random challenges: `Full` and `Loottable`
 
 Description: `Makes every blockdrop random, not with a pattern, just straight up random.`
 
-Interner Name: `RandomBlocksFull`
+Internal name: `RandomBlocksFull`
 
-displayName: `Random Blocks Full`
+Display name: `Random Blocks Full`
 
-type: `random`
+Type: `random`
 
-subType: `randomBlocks`
+Subtype: `randomBlocks`
 
 ### Random Blocks Loottable
 
 Description: `Makes every blockdrop random, with a pattern, making it predictably random.`
 
-Interner Name: `RandomBlocksLoottable`
+Internel name: `RandomBlocksLoottable`
 
-displayName: `Random Blocks Loottable`
+Display name: `Random Blocks Loottable`
 
-type: `random`
+Type: `random`
 
-subType: `randomBlocks`
+Subtype: `randomBlocks`
 
 ### Random Mobs Full
 
 Description: `Makes every Mobdrop random, not with a pattern, just straight up random`
 
-Interner Name: `RandomMobsFull`
+Internal name: `RandomMobsFull`
 
-displayName: `Random Mobs Full`
+Display name: `Random Mobs Full`
 
-type: `random`
+Type: `random`
 
-subType: `randomBlocks`
+Subtype: `randomBlocks`
 
 ### Random Mobs Loottable
 
 Description: `Makes every Mobdrop random, with a pattern, making it predictably random`
 
-Interner Name: `RandomMobsLoottable`
+Internal name: `RandomMobsLoottable`
 
-displayName: `Random Mobs Loottable`
+Display name: `Random Mobs Loottable`
 
-type: `random`
+Type: `random`
 
-subType: `randomBlocks`
+Subtype: `randomBlocks`
