@@ -26,4 +26,8 @@ Arguments:
 
 ## Permissions
 
-`challenge.timer`: Everything that has to do with the timer (even looking at the ui)
+### `challenge.timer`
+
+Everything that has to do with the timer (even looking at the ui)
+
+Default permission level: op (Every operator has the permission)
