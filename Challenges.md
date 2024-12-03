@@ -79,3 +79,9 @@ Used for managing challenges. Without any arguments the challenge ui gets opened
 `/challenge random`
 `/challenge random randommobsfull`
 `/challenge random randomblocksloottable`
+
+## Permissions
+
+`challenge.challenges.view`: View the challenge ui
+
+`challenge.challenges.change`: Activate or deactivate challenges
