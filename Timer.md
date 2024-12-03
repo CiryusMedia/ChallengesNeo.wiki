@@ -1,10 +1,10 @@
 The timer (`ChallengeTimer` in the code) counts time from when it is started by a player auntil it is stopped by the player or by challenge end behaviour.
 
-# Format
+## Format
 
 The format used is "`days` **Days** `hours`**:**`minutes`**:**`seconds`". Days only show up if the time surpassed a day
 
-# Command
+## Command
 
 `/timer`
 
@@ -23,3 +23,7 @@ Arguments:
 - `color`: Change the timer's color when it is running or it is paused. Opens a ui when used without any subarguments
   * Subarguments: `[running|paused]`: When used without any subarguments, opens the respective color ui
     + Subarguments: `<color>` (A chatcolor or formatting color see ["Formatting codes"](https://minecraft.wiki/w/Formatting_codes) on the Minecraft wiki
+
+## Permissions
+
+`challenge.timer`: Everything that has to do with the timer (even looking at the ui)
