@@ -26,7 +26,7 @@ Arguments:
 
 ## Permissions
 
-### `challenge.timer`
+### challenge.timer
 
 Everything that has to do with the timer (even looking at the ui)
 
