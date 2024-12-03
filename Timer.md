@@ -21,5 +21,5 @@ Arguments:
 - `display`: Change if the timer should be displayed when it is running or paused (depends on the subarguments)
   * Subarguments: `[running|paused]`
 - `color`: Change the timer's color when it is running or it is paused. Opens a ui when used without any subarguments
-  * Subarguments: `running|paused`: When used without any subarguments, opens the respective color ui
+  * Subarguments: `[running|paused]`: When used without any subarguments, opens the respective color ui
     + Subarguments: `<color>` (A chatcolor or formatting color see ["Formatting codes"](https://minecraft.wiki/w/Formatting_codes) on the Minecraft wiki
