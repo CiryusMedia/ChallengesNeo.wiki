@@ -2,7 +2,7 @@ The timer (`ChallengeTimer` in the code) counts time from when it is started by 
 
 # Format
 
-The format used is "`days` Days `hours`:`minutes`:`seconds`". Days only show up if the time surpassed a day
+The format used is "`days` **Days** `hours`**:**`minutes`**:**`seconds`". Days only show up if the time surpassed a day
 
 # Command
 
