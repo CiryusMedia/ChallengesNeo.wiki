@@ -65,3 +65,14 @@ Display name: `Random Mobs Loottable`
 Type: `random`
 
 Subtype: `randomBlocks`
+
+## Commands
+### `/challenge [random] <challenge> [on|off|true|false]` 
+
+Used for managing challenges. Without any arguments the challenge ui gets opened. with the first argument, the category, the ui for the category gets opened. The second challenge argument grant access to the state of the challenge. If there isn't a fourth argument to activate or deactivate the challenge, it queries for its current activation state
+
+*Examples*
+
+`/challenge random`
+`/challenge random randommobsfull`
+`/challenge random randomblocksloottable`
