@@ -82,13 +82,13 @@ Used for managing challenges. Without any arguments the challenge ui gets opened
 
 ## Permissions
 
-### `challenge.challenges.view`
+### challenge.challenges.view
 
 View the challenge ui
 
 Default permission level: `true` (Everyone has this permission by default)
 
-### `challenge.challenges.change`
+### challenge.challenges.change
 
 Activate or deactivate challenges
 
