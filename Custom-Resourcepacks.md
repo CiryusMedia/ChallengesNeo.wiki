@@ -1,5 +1,7 @@
 This plugin supports custom interface textures through [custom model data](https://minecraft.wiki/w/Data_component_format#custom_model_data). For a template/vanilla version of this pack, see [CiryusMedia/ChallengesNeoResourepack](https://github.com/CiryusMedia/ChallengesNeoResourcePack)
 
+**Not every cool desinged inventory will work, as every line filler item uses the same texture to fill each row!**
+
 # UIs ready for custom models
 
 ## General
