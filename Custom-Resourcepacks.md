@@ -134,28 +134,28 @@ Description: `The items that, when clicked, change the color to their associated
 
 Items: `Wool blocks:`
 
-`- Black`
+`- Black
 
-`- Blue`
+- Blue
 
-`- Green`
+- Green
 
-`- Cyan`
+- Cyan
 
-`- Red`
+- Red
 
-`- Purple`
+- Purple
 
-`- Yellow`
+- Yellow
 
-`- Light gray`
+- Light gray
 
-`- Gray`
+- Gray
 
-`- Lime`
+- Lime
 
-`- Magenta`
+- Magenta
 
-`- White`
+- White`
 
 Custom model data: `none` will be `1` for every item
