@@ -134,7 +134,8 @@ Description: `The items that, when clicked, change the color to their associated
 
 Items: `Wool blocks:`
 
-```- Black
+```
+- Black
 
 - Blue
 
@@ -156,6 +157,8 @@ Items: `Wool blocks:`
 
 - Magenta
 
-- White`
+- White
+
+
 
 Custom model data: `none` will be `1` for every item
