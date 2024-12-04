@@ -156,6 +156,6 @@ Items: `Wool blocks:`
 
 - Magenta
 
-- White```
+- White`
 
 Custom model data: `none` will be `1` for every item
