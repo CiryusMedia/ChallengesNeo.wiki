@@ -133,17 +133,29 @@ Custom model data: `1`
 Description: `The items that, when clicked, change the color to their associated chatcolor for when the timer is running or paused. See the color doc for further information which color is associated with which wool block`
 
 Items: `Wool blocks:`
+
 `- Black`
+
 `- Blue`
+
 `- Green`
+
 `- Cyan`
+
 `- Red`
+
 `- Purple`
+
 `- Yellow`
+
 `- Light gray`
+
 `- Gray`
+
 `- Lime`
+
 `- Magenta`
+
 `- White`
 
 Custom model data: `none` will be `1` for every item
