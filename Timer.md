@@ -4,6 +4,12 @@ The timer (`ChallengeTimer` in the code) counts time from when it is started by 
 
 The format used is "`days` **Days** `hours`**:**`minutes`**:**`seconds`". Days only show up if the time surpassed a day
 
+Examples: 
+
+1 day 16:42:58
+
+4:24:09
+
 ## Command
 
 `/timer`
