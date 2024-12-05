@@ -6,9 +6,9 @@ The format used is "`days` **Days** `hours`**:**`minutes`**:**`seconds`". Days o
 
 Examples: 
 
-1 day 16:42:58
+`1 day 16:42:58`
 
-4:24:09
+`4:24:09`
 
 ## Command
 
